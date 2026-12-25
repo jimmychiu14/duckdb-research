@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:40:45",
+  "updated_at": "2026-12-25 15:40:44",
   "summary": {
     "stock_code": "4979",
     "stock_name": "華星光",
@@ -10,8 +10,8 @@
     "avg_close": 281.33,
     "highest_price": 326.5,
     "lowest_price": 250.5,
-    "total_volume": 71359159,
-    "total_amount": 20391327810,
+    "total_volume": 71263092,
+    "total_amount": 20365485787,
     "last_close": 269.0,
     "weekly_return_pct": -0.37
   },
@@ -1587,8 +1587,8 @@
       "High": 280.5,
       "Low": 263.0,
       "Close": 269.0,
-      "Volume": 11329181,
-      "Amount": 3047549689,
+      "Volume": 11233114,
+      "Amount": 3021707666,
       "Change": -9.5,
       "Transactions": 0,
       "MA5": 284.7,
@@ -1604,8 +1604,8 @@
       "BB_Upper": 355.32,
       "BB_Middle": 294.9,
       "BB_Lower": 234.48,
-      "Vol_MA5": 13250773,
-      "Vol_MA20": 10645752
+      "Vol_MA5": 13231560,
+      "Vol_MA20": 10640948
     }
   ]
 }
